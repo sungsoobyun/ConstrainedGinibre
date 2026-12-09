@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the paper by Sung-Soo Byun and identify the exact software revision used."
+title: ConstrainedGinibre
+type: software
+authors:
+  - family-names: Byun
+    given-names: Sung-Soo
+abstract: "Lean formalisation accompanying What is the probability that all eigenvalues of a Ginibre matrix lie in a half-plane, and how are they distributed?"
+repository-code: "https://github.com/sungsoobyun/ConstrainedGinibre"
+license: Apache-2.0

@@ -1,0 +1,222 @@
+# Theorem index
+
+All 210 statements have author approval. The groups describe each declaration’s principal role in this paper. The CSV also records mathematical use, source digest, closed providers and kernel fingerprints. Each link below opens the owning Lean file. [Machine-readable index](PUBLIC_THEOREM_INDEX.csv) · [All 347 approved types](../verification/approved.json)
+
+## Technical supporting result (161)
+
+- [ConstrainedGinibre.analytic_schwarz_map](../ConstrainedGinibre/Stage2/Frozen/AnalyticSchwarzMap.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.angleAtWall_spec](../ConstrainedGinibre/Frozen/AngleAtWallSpec.lean) — angular/q parametrization, positivity and uniqueness
+- [ConstrainedGinibre.angularDenom_pos](../ConstrainedGinibre/Frozen/AngularDenomPos.lean) — angular/q parametrization, positivity and uniqueness
+- [ConstrainedGinibre.angularRadius_pos](../ConstrainedGinibre/Frozen/AngularRadiusPos.lean) — angular/q parametrization, positivity and uniqueness
+- [ConstrainedGinibre.angularWall_endpoints](../ConstrainedGinibre/Frozen/AngularWallEndpoints.lean) — angular/q parametrization, positivity and uniqueness
+- [ConstrainedGinibre.angularWall_hasDerivAt_neg](../ConstrainedGinibre/Frozen/AngularWallHasDerivAtNeg.lean) — angular/q parametrization, positivity and uniqueness
+- [ConstrainedGinibre.bijOn_angularWall](../ConstrainedGinibre/Frozen/BijOnAngularWall.lean) — angular/q parametrization, positivity and uniqueness
+- [ConstrainedGinibre.boundaryPoint_norm_sq_mean](../ConstrainedGinibre/Stage5/Frozen/BoundaryPointNormSqMean.lean) — Robin constant and circle means
+- [ConstrainedGinibre.boundaryX_coefficients](../ConstrainedGinibre/Stage2/Frozen/BoundaryXCoefficients.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.boundaryX_hasDerivAt](../ConstrainedGinibre/Stage2/Frozen/BoundaryXHasDerivAt.lean) — real exterior derivative via Poisson kernel
+- [ConstrainedGinibre.boundary_endpoints_contact](../ConstrainedGinibre/Stage2/Frozen/BoundaryEndpointsContact.lean) — boundary continuity, junctions and zero penalty
+- [ConstrainedGinibre.boundary_geometry](../ConstrainedGinibre/Stage2/Frozen/BoundaryGeometry.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.boundary_regularity](../ConstrainedGinibre/Stage2/Frozen/BoundaryRegularity.lean) — boundary continuity, junctions and zero penalty
+- [ConstrainedGinibre.boundary_shape](../ConstrainedGinibre/Stage2/Frozen/BoundaryShape.lean) — boundary continuity, junctions and zero penalty
+- [ConstrainedGinibre.boundary_winding](../ConstrainedGinibre/Stage2/Frozen/BoundaryWinding.lean) — winding, multiplicities and normalized bijection of exteriors
+- [ConstrainedGinibre.cauchyDifference_entire](../ConstrainedGinibre/Results/Stage3/CauchyDifferenceEntire.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.constrained_partition_freeEnergy](../ConstrainedGinibre/Results/Stage6/ConstrainedPartitionFreeEnergy.lean) — full-space and constrained leading free energy
+- [ConstrainedGinibre.contact_angle_asymptotic](../ConstrainedGinibre/Stage9B/Frozen/ContactAngleAsymptotic.lean) — two contact expansions and the one-sided inverse
+- [ConstrainedGinibre.contact_cusp_width](../ConstrainedGinibre/Stage9B/Frozen/ContactCuspWidth.lean) — two contact expansions and the one-sided inverse
+- [ConstrainedGinibre.contact_position_expansion](../ConstrainedGinibre/Stage9B/Frozen/ContactPositionExpansion.lean) — two contact expansions and the one-sided inverse
+- [ConstrainedGinibre.contact_slope_expansion](../ConstrainedGinibre/Stage9B/Frozen/ContactSlopeExpansion.lean) — two contact expansions and the one-sided inverse
+- [ConstrainedGinibre.continuous_height](../ConstrainedGinibre/Frozen/ContinuousHeight.lean) — shape, critical point, and inverse branches
+- [ConstrainedGinibre.continuous_junctionTerm](../ConstrainedGinibre/Stage2/Frozen/ContinuousJunctionTerm.lean) — boundary continuity, junctions and zero penalty
+- [ConstrainedGinibre.cosineCoeff_decay](../ConstrainedGinibre/Stage2/Frozen/CosineCoeffDecay.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.cosineCoeff_resummed](../ConstrainedGinibre/Stage2/Frozen/CosineCoeffResummed.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.cosineCoeff_values](../ConstrainedGinibre/Stage2/Frozen/CosineCoeffValues.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.deriv_height_limits](../ConstrainedGinibre/Frozen/DerivHeightLimits.lean) — shape, critical point, and inverse branches
+- [ConstrainedGinibre.existsUnique_angle](../ConstrainedGinibre/Frozen/ExistsUniqueAngle.lean) — angular/q parametrization, positivity and uniqueness
+- [ConstrainedGinibre.existsUnique_lowerPreimage](../ConstrainedGinibre/Frozen/ExistsUniqueLowerPreimage.lean) — shape, critical point, and inverse branches
+- [ConstrainedGinibre.existsUnique_mixedWallParameter](../ConstrainedGinibre/Results/Stage11C/ExistsUniqueMixedWallParameter.lean) — the unique inverse and its iff
+- [ConstrainedGinibre.existsUnique_upperPreimage](../ConstrainedGinibre/Frozen/ExistsUniqueUpperPreimage.lean) — shape, critical point, and inverse branches
+- [ConstrainedGinibre.exteriorCauchy_trace](../ConstrainedGinibre/Stage3/Frozen/ExteriorCauchyTrace.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.exteriorMap_counting_annulus](../ConstrainedGinibre/Stage2/Frozen/ExteriorMapCountingAnnulus.lean) — winding, multiplicities and normalized bijection of exteriors
+- [ConstrainedGinibre.exteriorMap_halfPlane](../ConstrainedGinibre/Results/Stage3/ExteriorMapHalfPlane.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.exteriorMap_preimages](../ConstrainedGinibre/Results/Stage2/ExteriorMapPreimages.lean) — winding, multiplicities and normalized bijection of exteriors
+- [ConstrainedGinibre.exteriorSeries_uniform](../ConstrainedGinibre/Stage2/Frozen/ExteriorSeriesUniform.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.filledRegion_eventually_isCompact_subset](../ConstrainedGinibre/Stage2/Frozen/FilledRegionEventuallyIsCompactSubset.lean) — uniform convergence and compact containment of regularised geometry
+- [ConstrainedGinibre.fixedWallFilter_neBot](../ConstrainedGinibre/Stage5/Frozen/FixedWallFilterNeBot.lean) — moving logarithmic singularity, all-centre estimates and pointwise Euler conditions
+- [ConstrainedGinibre.fixedWall_common_compact](../ConstrainedGinibre/Stage4/Frozen/FixedWallCommonCompact.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.fixedWall_equilibria_iff](../ConstrainedGinibre/Results/Stage4/FixedWallEquilibriaIff.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.fixedWall_regularised_family](../ConstrainedGinibre/Results/Stage4/FixedWallRegularisedFamily.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.fixedWall_slice_integral_tendsto](../ConstrainedGinibre/Stage4/Frozen/FixedWallSliceIntegralTendsto.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.fullFirstMoment_branches](../ConstrainedGinibre/Results/Stage9/FullFirstMomentBranches.lean) — full moment and rate function on the real line
+- [ConstrainedGinibre.fullRate_endpoint_derivatives](../ConstrainedGinibre/Stage9/Frozen/FullRateEndpointDerivatives.lean) — differentiated transition expansions
+- [ConstrainedGinibre.fullRate_endpoint_values](../ConstrainedGinibre/Stage9/Frozen/FullRateEndpointValues.lean) — differentiated transition expansions
+- [ConstrainedGinibre.fullRate_translation_bounds](../ConstrainedGinibre/Results/Stage9/FullRateTranslationBounds.lean) — full moment and rate function on the real line
+- [ConstrainedGinibre.gaussianWZ_mixed_hypotheses](../ConstrainedGinibre/Results/Stage6/GaussianWZMixedHypotheses.lean) — full-space and constrained leading free energy
+- [ConstrainedGinibre.gaussian_regularised_comparison](../ConstrainedGinibre/Stage4/Frozen/GaussianRegularisedComparison.lean) — hard energy and comparison against competitors
+- [ConstrainedGinibre.halfPlane_partition_ratio](../ConstrainedGinibre/Stage6/Frozen/HalfPlanePartitionRatio.lean) — finite-N Gaussian laws, exact partition and event identities
+- [ConstrainedGinibre.hardBulk_slice](../ConstrainedGinibre/Stage4/Frozen/HardBulkSlice.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.hardEulerLagrange_robin_limit](../ConstrainedGinibre/Results/Stage5/HardEulerLagrangeRobinLimit.lean) — moving logarithmic singularity, all-centre estimates and pointwise Euler conditions
+- [ConstrainedGinibre.hardHalfPlane_admissible](../ConstrainedGinibre/Stage4/Frozen/HardHalfPlaneAdmissible.lean) — hard energy and comparison against competitors
+- [ConstrainedGinibre.hardLogPotential_spec](../ConstrainedGinibre/Stage5/Frozen/HardLogPotentialSpec.lean) — moving logarithmic singularity, all-centre estimates and pointwise Euler conditions
+- [ConstrainedGinibre.hardMeasure_reflection](../ConstrainedGinibre/Stage9/Frozen/HardMeasureReflection.lean) — two endpoint regimes, limiting profiles and singular density
+- [ConstrainedGinibre.hardMinimum_mixed](../ConstrainedGinibre/Results/Stage6/HardMinimumMixed.lean) — full-space and constrained leading free energy
+- [ConstrainedGinibre.hardSlice_ball_bounds](../ConstrainedGinibre/Stage4/Frozen/HardSliceBallBounds.lean) — hard energy and comparison against competitors
+- [ConstrainedGinibre.hardSlice_integral](../ConstrainedGinibre/Stage4/Frozen/HardSliceIntegral.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.hardSlice_regular](../ConstrainedGinibre/Stage4/Frozen/HardSliceRegular.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.hardWallEnergy_eq](../ConstrainedGinibre/Stage4/Frozen/HardWallEnergyEq.lean) — hard energy and comparison against competitors
+- [ConstrainedGinibre.hardWall_minimiser_iff_gaussian](../ConstrainedGinibre/Stage4/Frozen/HardWallMinimiserIffGaussian.lean) — hard energy and comparison against competitors
+- [ConstrainedGinibre.hardWall_minimiser_unique](../ConstrainedGinibre/Results/Stage4/HardWallMinimiserUnique.lean) — hard energy and comparison against competitors
+- [ConstrainedGinibre.hardWall_slice](../ConstrainedGinibre/Stage4/Frozen/HardWallSlice.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.hard_boundary_square_mean](../ConstrainedGinibre/Stage5/Frozen/HardBoundarySquareMean.lean) — Robin constant and circle means
+- [ConstrainedGinibre.hard_bulk_frontier](../ConstrainedGinibre/Stage9B/Frozen/HardBulkFrontier.lean) — bulk and full equilibrium support
+- [ConstrainedGinibre.hard_dilation_energy](../ConstrainedGinibre/Results/Stage5/HardDilationEnergy.lean) — first and quadratic moments, dilation and equilibrium energy
+- [ConstrainedGinibre.hard_energy_robin](../ConstrainedGinibre/Results/Stage5/HardEnergyRobin.lean) — first and quadratic moments, dilation and equilibrium energy
+- [ConstrainedGinibre.hard_first_moment](../ConstrainedGinibre/Results/Stage5/HardFirstMoment.lean) — first and quadratic moments, dilation and equilibrium energy
+- [ConstrainedGinibre.hard_parameter_identities](../ConstrainedGinibre/Stage5/Frozen/HardParameterIdentities.lean) — Robin constant and circle means
+- [ConstrainedGinibre.hard_quadratic_moment](../ConstrainedGinibre/Results/Stage5/HardQuadraticMoment.lean) — first and quadratic moments, dilation and equilibrium energy
+- [ConstrainedGinibre.hard_support_approximation](../ConstrainedGinibre/Stage5/Frozen/HardSupportApproximation.lean) — moving logarithmic singularity, all-centre estimates and pointwise Euler conditions
+- [ConstrainedGinibre.hard_wall_equilibrium_support](../ConstrainedGinibre/Results/Stage9B/HardWallEquilibriumSupport.lean) — bulk and full equilibrium support
+- [ConstrainedGinibre.height_at_peak](../ConstrainedGinibre/Frozen/HeightAtPeak.lean) — shape, critical point, and inverse branches
+- [ConstrainedGinibre.height_cos_eq](../ConstrainedGinibre/Stage2/Frozen/HeightCosEq.lean) — uniform convergence and compact containment of regularised geometry
+- [ConstrainedGinibre.height_endpoints_contact](../ConstrainedGinibre/Frozen/HeightEndpointsContact.lean) — shape, critical point, and inverse branches
+- [ConstrainedGinibre.height_hasDerivAt](../ConstrainedGinibre/Frozen/HeightHasDerivAt.lean) — shape, critical point, and inverse branches
+- [ConstrainedGinibre.logRatio_branch](../ConstrainedGinibre/Stage2/Frozen/LogRatioBranch.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.logRatio_sine_series](../ConstrainedGinibre/Stage2/Frozen/LogRatioSineSeries.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.matrixHalfPlane_law](../ConstrainedGinibre/Results/Stage6/MatrixHalfPlaneLaw.lean) — finite-N Gaussian laws, exact partition and event identities
+- [ConstrainedGinibre.mixedExteriorInverse_spec](../ConstrainedGinibre/Results/Stage3/MixedExteriorInverseSpec.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.mixedInterfaces_cover](../ConstrainedGinibre/Stage3/Frozen/MixedInterfacesCover.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.mixedMoment_angular](../ConstrainedGinibre/Results/Stage9/MixedMomentAngular.lean) — full moment and rate function on the real line
+- [ConstrainedGinibre.mixedWallParameter_spec](../ConstrainedGinibre/Results/Stage11C/MixedWallParameterSpec.lean) — the unique inverse and its iff
+- [ConstrainedGinibre.peakPoint_spec](../ConstrainedGinibre/Frozen/PeakPointSpec.lean) — shape, critical point, and inverse branches
+- [ConstrainedGinibre.piecewiseCauchy_asymptotic](../ConstrainedGinibre/Results/Stage3/PiecewiseCauchyAsymptotic.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.piecewiseCauchy_regular](../ConstrainedGinibre/Results/Stage3/PiecewiseCauchyRegular.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.piecewiseCauchy_weak_off_interfaces](../ConstrainedGinibre/Results/Stage3/PiecewiseCauchyWeakOffInterfaces.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.positivePart_cosine_series](../ConstrainedGinibre/Stage2/Frozen/PositivePartCosineSeries.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.qAngle_spec](../ConstrainedGinibre/Frozen/QAngleSpec.lean) — angular/q parametrization, positivity and uniqueness
+- [ConstrainedGinibre.qParam_eq_angular](../ConstrainedGinibre/Frozen/QParamEqAngular.lean) — angular/q parametrization, positivity and uniqueness
+- [ConstrainedGinibre.qParam_identities](../ConstrainedGinibre/Frozen/QParamIdentities.lean) — angular/q parametrization, positivity and uniqueness
+- [ConstrainedGinibre.qWall_strictMono_bijOn](../ConstrainedGinibre/Frozen/QWallStrictMonoBijOn.lean) — angular/q parametrization, positivity and uniqueness
+- [ConstrainedGinibre.quadraticField_growth](../ConstrainedGinibre/Stage3/Frozen/QuadraticFieldGrowth.lean) — weighted kernel, atoms and signed integral splitting
+- [ConstrainedGinibre.realKernel_derivatives](../ConstrainedGinibre/Stage2/Frozen/RealKernelDerivatives.lean) — real exterior derivative via Poisson kernel
+- [ConstrainedGinibre.regularisedBoundary_smooth_rectifiable](../ConstrainedGinibre/Results/Stage11C/RegularisedBoundarySmoothRectifiable.lean) — smoothness off junctions and global rectifiability
+- [ConstrainedGinibre.regularisedBoundary_tendsto](../ConstrainedGinibre/Stage2/Frozen/RegularisedBoundaryTendsto.lean) — uniform convergence and compact containment of regularised geometry
+- [ConstrainedGinibre.regularisedCauchy_asymptotic](../ConstrainedGinibre/Stage3/Frozen/RegularisedCauchyAsymptotic.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.regularisedCauchy_distribution](../ConstrainedGinibre/Results/Stage3/RegularisedCauchyDistribution.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.regularisedCauchy_identification](../ConstrainedGinibre/Results/Stage3/RegularisedCauchyIdentification.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.regularisedCauchy_spec](../ConstrainedGinibre/Results/Stage3/RegularisedCauchySpec.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.regularisedDensity_memLp](../ConstrainedGinibre/Stage3/Frozen/RegularisedDensityMemLp.lean) — actual area density and its support
+- [ConstrainedGinibre.regularisedDisc_threshold](../ConstrainedGinibre/Stage9/Frozen/RegularisedDiscThreshold.lean) — quadratic pieces, threshold equalities and strict contact cases
+- [ConstrainedGinibre.regularisedEffectivePotential_dz](../ConstrainedGinibre/Results/Stage3/RegularisedEffectivePotentialDz.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.regularisedEffectivePotential_on_region](../ConstrainedGinibre/Results/Stage3/RegularisedEffectivePotentialOnRegion.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.regularisedEffectivePotential_real_axis](../ConstrainedGinibre/Results/Stage3/RegularisedEffectivePotentialRealAxis.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.regularisedEffectivePotential_vertical](../ConstrainedGinibre/Results/Stage3/RegularisedEffectivePotentialVertical.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.regularisedEllipse_cauchy_bound](../ConstrainedGinibre/Results/Stage8/RegularisedEllipseCauchyBound.lean) — finite-penalty disk and ellipse regimes
+- [ConstrainedGinibre.regularisedEllipse_eulerLagrange](../ConstrainedGinibre/Results/Stage8/RegularisedEllipseEulerLagrange.lean) — finite-penalty disk and ellipse regimes
+- [ConstrainedGinibre.regularisedEllipse_geometry](../ConstrainedGinibre/Stage8/Frozen/RegularisedEllipseGeometry.lean) — finite-penalty disk and ellipse regimes
+- [ConstrainedGinibre.regularisedEllipse_strict_threshold](../ConstrainedGinibre/Stage9/Frozen/RegularisedEllipseStrictThreshold.lean) — quadratic pieces, threshold equalities and strict contact cases
+- [ConstrainedGinibre.regularisedEllipse_threshold_contact](../ConstrainedGinibre/Stage9/Frozen/RegularisedEllipseThresholdContact.lean) — quadratic pieces, threshold equalities and strict contact cases
+- [ConstrainedGinibre.regularisedEllipse_zero](../ConstrainedGinibre/Stage8/Frozen/RegularisedEllipseZero.lean) — finite-penalty disk and ellipse regimes
+- [ConstrainedGinibre.regularisedEnergy_finite](../ConstrainedGinibre/Stage3/Frozen/RegularisedEnergyFinite.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.regularisedEquilibrium_outer_limit](../ConstrainedGinibre/Results/Stage11C/RegularisedEquilibriumOuterLimit.lean) — unique regularised families and outer weak limit
+- [ConstrainedGinibre.regularisedEulerLagrange](../ConstrainedGinibre/Results/Stage3/RegularisedEulerLagrange.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.regularisedLogPotential_spec](../ConstrainedGinibre/Results/Stage3/RegularisedLogPotentialSpec.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.regularisedLogPotential_tendsto_moving](../ConstrainedGinibre/Stage5/Frozen/RegularisedLogPotentialTendstoMoving.lean) — moving logarithmic singularity, all-centre estimates and pointwise Euler conditions
+- [ConstrainedGinibre.regularisedMeasure_density_support](../ConstrainedGinibre/Stage3/Frozen/RegularisedMeasureDensitySupport.lean) — actual area density and its support
+- [ConstrainedGinibre.regularisedMeasure_mass](../ConstrainedGinibre/Results/Stage3/RegularisedMeasureMass.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.regularisedMixed_both_sides](../ConstrainedGinibre/Stage9/Frozen/RegularisedMixedBothSides.lean) — quadratic pieces, threshold equalities and strict contact cases
+- [ConstrainedGinibre.regularisedQ_completed_square](../ConstrainedGinibre/Stage9/Frozen/RegularisedQCompletedSquare.lean) — quadratic pieces, threshold equalities and strict contact cases
+- [ConstrainedGinibre.regularisedQ_dz_laplacian](../ConstrainedGinibre/Stage3/Frozen/RegularisedQDzLaplacian.lean) — quadratic-penalty differentiation
+- [ConstrainedGinibre.regularisedQ_formula](../ConstrainedGinibre/Stage3/Frozen/RegularisedQFormula.lean) — quadratic-penalty differentiation
+- [ConstrainedGinibre.regularisedQ_regular](../ConstrainedGinibre/Stage3/Frozen/RegularisedQRegular.lean) — quadratic-penalty differentiation
+- [ConstrainedGinibre.regularisedQ_tendsto_hardWallPotential](../ConstrainedGinibre/Stage9B/Frozen/RegularisedQTendstoHardWallPotential.lean) — pointwise extended limit of the penalty
+- [ConstrainedGinibre.regularisedRobin_boundary_mean](../ConstrainedGinibre/Results/Stage5/RegularisedRobinBoundaryMean.lean) — Robin constant and circle means
+- [ConstrainedGinibre.regularisedZero_all_walls](../ConstrainedGinibre/Results/Stage9/RegularisedZeroAllWalls.lean) — quadratic pieces, threshold equalities and strict contact cases
+- [ConstrainedGinibre.regularised_energy_le_hard](../ConstrainedGinibre/Results/Stage4/RegularisedEnergyLeHard.lean) — hard energy and comparison against competitors
+- [ConstrainedGinibre.regularised_first_moment](../ConstrainedGinibre/Results/Stage5/RegularisedFirstMoment.lean) — first and quadratic moments, dilation and equilibrium energy
+- [ConstrainedGinibre.regularised_half_slice_integrals](../ConstrainedGinibre/Stage4/Frozen/RegularisedHalfSliceIntegrals.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.regularised_parameters_tendsto](../ConstrainedGinibre/Frozen/RegularisedParametersTendsto.lean) — fixed-wall parameters at large t
+- [ConstrainedGinibre.regularised_penalty_bound](../ConstrainedGinibre/Stage5/Frozen/RegularisedPenaltyBound.lean) — moving logarithmic singularity, all-centre estimates and pointwise Euler conditions
+- [ConstrainedGinibre.regularised_slice_formula](../ConstrainedGinibre/Stage4/Frozen/RegularisedSliceFormula.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.regularised_slice_integrability](../ConstrainedGinibre/Stage4/Frozen/RegularisedSliceIntegrability.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.regularised_slice_jacobians](../ConstrainedGinibre/Stage4/Frozen/RegularisedSliceJacobians.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.regularised_split_measure](../ConstrainedGinibre/Stage4/Frozen/RegularisedSplitMeasure.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.regularised_vertical_section](../ConstrainedGinibre/Stage4/Frozen/RegularisedVerticalSection.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.schwarzKernel_series](../ConstrainedGinibre/Stage2/Frozen/SchwarzKernelSeries.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.schwarz_extension](../ConstrainedGinibre/Stage2/Frozen/SchwarzExtension.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.schwarz_fourier_integral](../ConstrainedGinibre/Stage2/Frozen/SchwarzFourierIntegral.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.schwarz_poisson_value](../ConstrainedGinibre/Stage2/Frozen/SchwarzPoissonValue.lean) — real exterior derivative via Poisson kernel
+- [ConstrainedGinibre.schwarz_real_deriv](../ConstrainedGinibre/Stage2/Frozen/SchwarzRealDeriv.lean) — real exterior derivative via Poisson kernel
+- [ConstrainedGinibre.schwarz_real_value](../ConstrainedGinibre/Stage2/Frozen/SchwarzRealValue.lean) — real exterior derivative via Poisson kernel
+- [ConstrainedGinibre.sineSq_kernel_integral](../ConstrainedGinibre/Stage2/Frozen/SineSqKernelIntegral.lean) — real exterior derivative via Poisson kernel
+- [ConstrainedGinibre.sine_boundary_series](../ConstrainedGinibre/Stage2/Frozen/SineBoundarySeries.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.sine_tail_identity](../ConstrainedGinibre/Stage9/Frozen/SineTailIdentity.lean) — full moment and rate function on the real line
+- [ConstrainedGinibre.sliceLimit_decomposition](../ConstrainedGinibre/Stage4/Frozen/SliceLimitDecomposition.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.sliceLimit_energy_lt_top](../ConstrainedGinibre/Stage4/Frozen/SliceLimitEnergyLtTop.lean) — hard energy and comparison against competitors
+- [ConstrainedGinibre.sliceLimit_mass](../ConstrainedGinibre/Results/Stage4/SliceLimitMass.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.sliceLimit_minimises](../ConstrainedGinibre/Results/Stage4/SliceLimitMinimises.lean) — hard energy and comparison against competitors
+- [ConstrainedGinibre.strictAnti_angularWall](../ConstrainedGinibre/Frozen/StrictAntiAngularWall.lean) — angular/q parametrization, positivity and uniqueness
+- [ConstrainedGinibre.strictConcaveOn_height](../ConstrainedGinibre/Frozen/StrictConcaveOnHeight.lean) — shape, critical point, and inverse branches
+- [ConstrainedGinibre.uMinus_spec](../ConstrainedGinibre/Frozen/UMinusSpec.lean) — shape, critical point, and inverse branches
+- [ConstrainedGinibre.uPlus_spec](../ConstrainedGinibre/Frozen/UPlusSpec.lean) — shape, critical point, and inverse branches
+- [ConstrainedGinibre.wallDensity_endpoints](../ConstrainedGinibre/Stage4/Frozen/WallDensityEndpoints.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.wallDensity_regular](../ConstrainedGinibre/Stage4/Frozen/WallDensityRegular.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.wallDensity_sections](../ConstrainedGinibre/Stage4/Frozen/WallDensitySections.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.wallDensity_upper_tip](../ConstrainedGinibre/Stage9/Frozen/WallDensityUpperTip.lean) — two endpoint regimes, limiting profiles and singular density
+- [ConstrainedGinibre.wallG_boundaryX](../ConstrainedGinibre/Stage3/Frozen/WallGBoundaryX.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.wallSuperlevel_high](../ConstrainedGinibre/Stage4/Frozen/WallSuperlevelHigh.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.wallSuperlevel_low](../ConstrainedGinibre/Stage4/Frozen/WallSuperlevelLow.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.wallSuperlevel_middle](../ConstrainedGinibre/Stage4/Frozen/WallSuperlevelMiddle.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+
+## Reusable mathematical lemma (16)
+
+- [ConstrainedGinibre.boundedLogKernel_approximation](../ConstrainedGinibre/Stage4/Frozen/BoundedLogKernelApproximation.lean) — hard energy and comparison against competitors
+- [ConstrainedGinibre.compactEnergy_limits](../ConstrainedGinibre/Stage4/Frozen/CompactEnergyLimits.lean) — hard energy and comparison against competitors
+- [ConstrainedGinibre.compactEnergy_limits_of_eventually_supported](../ConstrainedGinibre/Results/Stage11E/CompactEnergyLimits.lean) — common compact support; weak convergence and energy
+- [ConstrainedGinibre.compactLogEnergy_map_add_real](../ConstrainedGinibre/Results/Stage11E/EnergyTranslation.lean) — real translation of signed logarithmic energy
+- [ConstrainedGinibre.compactLogEnergy_split](../ConstrainedGinibre/Stage4/Frozen/CompactLogEnergySplit.lean) — hard energy and comparison against competitors
+- [ConstrainedGinibre.gaussianPartition_exact](../ConstrainedGinibre/Results/Stage6/GaussianPartitionExact.lean) — finite-N Gaussian laws, exact partition and event identities
+- [ConstrainedGinibre.gaussianPartition_limit](../ConstrainedGinibre/Results/Stage6/GaussianPartitionLimit.lean) — full-space and constrained leading free energy
+- [ConstrainedGinibre.gaussian_disk_minimum](../ConstrainedGinibre/Results/Stage6/GaussianDiskMinimum.lean) — full-space and constrained leading free energy
+- [ConstrainedGinibre.ginibreNormalization](../ConstrainedGinibre/Stage6/Frozen/GinibreNormalization.lean) — finite-N Gaussian laws, exact partition and event identities
+- [ConstrainedGinibre.logarithmic_truncation_error](../ConstrainedGinibre/Stage5/Frozen/LogarithmicTruncationError.lean) — moving logarithmic singularity, all-centre estimates and pointwise Euler conditions
+- [ConstrainedGinibre.partition_area_scaling](../ConstrainedGinibre/Stage6/Frozen/PartitionAreaScaling.lean) — full-space and constrained leading free energy
+- [ConstrainedGinibre.quadraticWeightedEnergy_atom](../ConstrainedGinibre/Stage3/Frozen/QuadraticWeightedEnergyAtom.lean) — weighted kernel, atoms and signed integral splitting
+- [ConstrainedGinibre.quadraticWeightedEnergy_map_add_real](../ConstrainedGinibre/Results/Stage11E/EnergyTranslation.lean) — translation increment of quadratic energy
+- [ConstrainedGinibre.quadraticWeightedEnergy_map_add_real_sub](../ConstrainedGinibre/Results/Stage11E/EnergyTranslation.lean) — translation difference on finite energy
+- [ConstrainedGinibre.quadraticWeightedEnergy_split](../ConstrainedGinibre/Stage3/Frozen/QuadraticWeightedEnergySplit.lean) — weighted kernel, atoms and signed integral splitting
+- [ConstrainedGinibre.weightedPairKernel_spec](../ConstrainedGinibre/Stage3/Frozen/WeightedPairKernelSpec.lean) — weighted kernel, atoms and signed integral splitting
+
+## Paper-level statement (33)
+
+- [ConstrainedGinibre.closedExteriorMap_homeomorph](../ConstrainedGinibre/Results/Stage2/ClosedExteriorMapHomeomorph.lean) — winding, multiplicities and normalized bijection of exteriors
+- [ConstrainedGinibre.component_masses](../ConstrainedGinibre/Results/Stage7/ComponentMasses.lean) — overhang, mass and contact corollaries
+- [ConstrainedGinibre.constrainedEquilibrium_mixed](../ConstrainedGinibre/Results/Stage4/ConstrainedEquilibriumMixed.lean) — hard energy and comparison against competitors
+- [ConstrainedGinibre.equilibriumEnergy_mixed](../ConstrainedGinibre/Results/Stage5/EquilibriumEnergyMixed.lean) — first and quadratic moments, dilation and equilibrium energy
+- [ConstrainedGinibre.existsUnique_criticalPoint](../ConstrainedGinibre/Frozen/ExistsUniqueCriticalPoint.lean) — shape, critical point, and inverse branches
+- [ConstrainedGinibre.exteriorMap_conformal](../ConstrainedGinibre/Results/Stage2/ExteriorMapConformal.lean) — winding, multiplicities and normalized bijection of exteriors
+- [ConstrainedGinibre.exteriorMap_laurent](../ConstrainedGinibre/Stage2/Frozen/ExteriorMapLaurent.lean) — Laurent coefficients at infinity
+- [ConstrainedGinibre.exteriorMap_log_formula](../ConstrainedGinibre/Stage2/Frozen/ExteriorMapLogFormula.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.exteriorMap_real_deriv_ge](../ConstrainedGinibre/Stage2/Frozen/ExteriorMapRealDerivGe.lean) — real exterior derivative via Poisson kernel
+- [ConstrainedGinibre.exteriorMap_trace](../ConstrainedGinibre/Stage2/Frozen/ExteriorMapTrace.lean) — Jordan boundary, Fourier and Schwarz/logarithm representations
+- [ConstrainedGinibre.freeBoundary_tangential_contact](../ConstrainedGinibre/Stage7/Frozen/FreeBoundaryTangentialContact.lean) — overhang, mass and contact corollaries
+- [ConstrainedGinibre.fullRate_hasDerivAt](../ConstrainedGinibre/Results/Stage9/FullRateHasDerivAt.lean) — full moment and rate function on the real line
+- [ConstrainedGinibre.fullRate_strictMono](../ConstrainedGinibre/Stage9/Frozen/FullRateStrictMono.lean) — full moment and rate function on the real line
+- [ConstrainedGinibre.fullRate_transition_regularity](../ConstrainedGinibre/Stage9/Frozen/FullRateTransitionRegularity.lean) — differentiated transition expansions
+- [ConstrainedGinibre.gaussianMinimum_hardHalfPlane](../ConstrainedGinibre/Results/Stage11E/GlobalWall.lean) — all-wall numerical energy infimum
+- [ConstrainedGinibre.ginibreEigenvalueLaw_lowerTail_all](../ConstrainedGinibre/Results/Stage11E/GlobalWall.lean) — all-wall symmetric spectral confinement probability
+- [ConstrainedGinibre.ginibreMatrixLaw_lowerTail_all](../ConstrainedGinibre/Results/Stage11E/GlobalWall.lean) — all-wall Gaussian matrix confinement probability
+- [ConstrainedGinibre.ginibre_lowerTail](../ConstrainedGinibre/Results/Stage6/GinibreLowerTail.lean) — N² log probability of actual Gaussian matrix wall event
+- [ConstrainedGinibre.hardWallEquilibrium_iff_explicitWallFamily](../ConstrainedGinibre/Results/Stage11C/HardWallEquilibriumIffExplicitWallFamily.lean) — unique equilibrium for all real walls
+- [ConstrainedGinibre.height_hasDerivAt_deriv_neg](../ConstrainedGinibre/Frozen/HeightHasDerivAtDerivNeg.lean) — shape, critical point, and inverse branches
+- [ConstrainedGinibre.leftTransition_circular](../ConstrainedGinibre/Results/Stage9/LeftTransitionCircular.lean) — two endpoint regimes, limiting profiles and singular density
+- [ConstrainedGinibre.leftTransition_mass](../ConstrainedGinibre/Results/Stage9/LeftTransitionMass.lean) — two endpoint regimes, limiting profiles and singular density
+- [ConstrainedGinibre.leftTransition_overhang](../ConstrainedGinibre/Stage9/Frozen/LeftTransitionOverhang.lean) — two endpoint regimes, limiting profiles and singular density
+- [ConstrainedGinibre.modifiedRobin_mixed](../ConstrainedGinibre/Results/Stage5/ModifiedRobinMixed.lean) — Robin constant and circle means
+- [ConstrainedGinibre.regularisedEquilibrium_disc](../ConstrainedGinibre/Results/Stage8/RegularisedEquilibriumDisc.lean) — finite-penalty disk and ellipse regimes
+- [ConstrainedGinibre.regularisedEquilibrium_ellipse](../ConstrainedGinibre/Results/Stage8/RegularisedEquilibriumEllipse.lean) — finite-penalty disk and ellipse regimes
+- [ConstrainedGinibre.regularisedEquilibrium_mixed](../ConstrainedGinibre/Results/Stage3/RegularisedEquilibriumMixed.lean) — Cauchy identity, Euler conditions and regularised mixed optimizer
+- [ConstrainedGinibre.regularisedEquilibrium_tendsto_hard](../ConstrainedGinibre/Results/Stage4/RegularisedEquilibriumTendstoHard.lean) — vertical slices, inverse-branch measure and fixed-wall weak convergence
+- [ConstrainedGinibre.rightTransition_density](../ConstrainedGinibre/Stage9/Frozen/RightTransitionDensity.lean) — two endpoint regimes, limiting profiles and singular density
+- [ConstrainedGinibre.rightTransition_inverse_branches](../ConstrainedGinibre/Stage9/Frozen/RightTransitionInverseBranches.lean) — two endpoint regimes, limiting profiles and singular density
+- [ConstrainedGinibre.rightTransition_mass](../ConstrainedGinibre/Stage9/Frozen/RightTransitionMass.lean) — two endpoint regimes, limiting profiles and singular density
+- [ConstrainedGinibre.rightTransition_profiles](../ConstrainedGinibre/Stage9/Frozen/RightTransitionProfiles.lean) — two endpoint regimes, limiting profiles and singular density
+- [ConstrainedGinibre.singularSupport_extension](../ConstrainedGinibre/Stage7/Frozen/SingularSupportExtension.lean) — overhang, mass and contact corollaries

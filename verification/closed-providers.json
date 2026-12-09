@@ -1,0 +1,12 @@
+{
+  "Stage10B.frostman": "ConstrainedGinibre.QuadraticFrostmanPrinciple",
+  "Stage10B.gaussianUnique": "ConstrainedGinibre.ClosedGaussianUniquenessPrinciple",
+  "Stage10C.cauchyDensity": "ConstrainedGinibre.CauchyDensityPrinciple",
+  "Stage10C.dbarWeyl": "ConstrainedGinibre.DbarWeylPrinciple",
+  "Stage10C.newtonianDensity": "ConstrainedGinibre.NewtonianDensityPrinciple",
+  "Stage10D.Annulus.annularArgument": "ConstrainedGinibre.AnnularArgumentPrinciple",
+  "Stage10D.Removal.continuousRemoval": "ConstrainedGinibre.ContinuousRemovalPrinciple",
+  "Stage10D.ellipseCauchy": "ConstrainedGinibre.EllipseCauchyPrinciple",
+  "Stage10E.ginibreLaw": "ConstrainedGinibre.GinibreEigenvalueLawPrinciple",
+  "Stage10F.gaussianWZ": "ConstrainedGinibre.GaussianWZPrinciple"
+}

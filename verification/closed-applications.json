@@ -1,0 +1,330 @@
+{
+  "ConstrainedGinibre.cauchyDifference_entire": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.closedExteriorMap_homeomorph": [
+    "Stage10D.Annulus.annularArgument"
+  ],
+  "ConstrainedGinibre.component_masses": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.constrainedEquilibrium_mixed": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity",
+    "Stage10B.frostman",
+    "Stage10B.gaussianUnique"
+  ],
+  "ConstrainedGinibre.constrained_partition_freeEnergy": [
+    "Stage10F.gaussianWZ",
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity",
+    "Stage10B.frostman",
+    "Stage10B.gaussianUnique"
+  ],
+  "ConstrainedGinibre.equilibriumEnergy_mixed": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity",
+    "Stage10B.frostman",
+    "Stage10B.gaussianUnique"
+  ],
+  "ConstrainedGinibre.exteriorMap_conformal": [
+    "Stage10D.Annulus.annularArgument"
+  ],
+  "ConstrainedGinibre.exteriorMap_halfPlane": [
+    "Stage10D.Annulus.annularArgument"
+  ],
+  "ConstrainedGinibre.exteriorMap_preimages": [
+    "Stage10D.Annulus.annularArgument"
+  ],
+  "ConstrainedGinibre.fixedWall_equilibria_iff": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity",
+    "Stage10B.frostman"
+  ],
+  "ConstrainedGinibre.fixedWall_regularised_family": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.fullFirstMoment_branches": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.fullRate_hasDerivAt": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.fullRate_translation_bounds": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.gaussianPartition_exact": [
+    "Stage10E.ginibreLaw"
+  ],
+  "ConstrainedGinibre.gaussianPartition_limit": [
+    "Stage10E.ginibreLaw"
+  ],
+  "ConstrainedGinibre.gaussianWZ_mixed_hypotheses": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.gaussian_disk_minimum": [
+    "Stage10B.frostman"
+  ],
+  "ConstrainedGinibre.ginibre_lowerTail": [
+    "Stage10E.ginibreLaw",
+    "Stage10F.gaussianWZ",
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity",
+    "Stage10B.frostman",
+    "Stage10B.gaussianUnique"
+  ],
+  "ConstrainedGinibre.hardEulerLagrange_robin_limit": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity"
+  ],
+  "ConstrainedGinibre.hardMinimum_mixed": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity",
+    "Stage10B.frostman",
+    "Stage10B.gaussianUnique"
+  ],
+  "ConstrainedGinibre.hardWall_minimiser_unique": [
+    "Stage10B.gaussianUnique"
+  ],
+  "ConstrainedGinibre.hard_dilation_energy": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.hard_energy_robin": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.hard_first_moment": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.hard_quadratic_moment": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity",
+    "Stage10B.frostman"
+  ],
+  "ConstrainedGinibre.hard_wall_equilibrium_support": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity",
+    "Stage10B.frostman",
+    "Stage10B.gaussianUnique"
+  ],
+  "ConstrainedGinibre.leftTransition_circular": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.leftTransition_mass": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.matrixHalfPlane_law": [
+    "Stage10E.ginibreLaw"
+  ],
+  "ConstrainedGinibre.mixedExteriorInverse_spec": [
+    "Stage10D.Annulus.annularArgument"
+  ],
+  "ConstrainedGinibre.mixedMoment_angular": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.modifiedRobin_mixed": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity"
+  ],
+  "ConstrainedGinibre.piecewiseCauchy_asymptotic": [
+    "Stage10D.Annulus.annularArgument"
+  ],
+  "ConstrainedGinibre.piecewiseCauchy_regular": [
+    "Stage10D.Annulus.annularArgument"
+  ],
+  "ConstrainedGinibre.piecewiseCauchy_weak_off_interfaces": [
+    "Stage10D.Annulus.annularArgument"
+  ],
+  "ConstrainedGinibre.regularisedCauchy_distribution": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.regularisedCauchy_identification": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.regularisedCauchy_spec": [
+    "Stage10C.cauchyDensity"
+  ],
+  "ConstrainedGinibre.regularisedEffectivePotential_dz": [
+    "Stage10C.newtonianDensity"
+  ],
+  "ConstrainedGinibre.regularisedEffectivePotential_on_region": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity"
+  ],
+  "ConstrainedGinibre.regularisedEffectivePotential_real_axis": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity"
+  ],
+  "ConstrainedGinibre.regularisedEffectivePotential_vertical": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity"
+  ],
+  "ConstrainedGinibre.regularisedEllipse_cauchy_bound": [
+    "Stage10D.ellipseCauchy"
+  ],
+  "ConstrainedGinibre.regularisedEllipse_eulerLagrange": [
+    "Stage10D.ellipseCauchy",
+    "Stage10C.newtonianDensity"
+  ],
+  "ConstrainedGinibre.regularisedEquilibrium_disc": [
+    "Stage10B.frostman"
+  ],
+  "ConstrainedGinibre.regularisedEquilibrium_ellipse": [
+    "Stage10D.ellipseCauchy",
+    "Stage10C.newtonianDensity",
+    "Stage10B.frostman"
+  ],
+  "ConstrainedGinibre.regularisedEquilibrium_mixed": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity",
+    "Stage10B.frostman"
+  ],
+  "ConstrainedGinibre.regularisedEquilibrium_tendsto_hard": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity",
+    "Stage10B.frostman"
+  ],
+  "ConstrainedGinibre.regularisedEulerLagrange": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity"
+  ],
+  "ConstrainedGinibre.regularisedLogPotential_spec": [
+    "Stage10C.newtonianDensity"
+  ],
+  "ConstrainedGinibre.regularisedMeasure_mass": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.regularisedRobin_boundary_mean": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity"
+  ],
+  "ConstrainedGinibre.regularisedZero_all_walls": [
+    "Stage10B.frostman"
+  ],
+  "ConstrainedGinibre.regularised_energy_le_hard": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity",
+    "Stage10B.frostman"
+  ],
+  "ConstrainedGinibre.regularised_first_moment": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.sliceLimit_mass": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval"
+  ],
+  "ConstrainedGinibre.sliceLimit_minimises": [
+    "Stage10D.Annulus.annularArgument",
+    "Stage10C.cauchyDensity",
+    "Stage10C.dbarWeyl",
+    "Stage10D.Removal.continuousRemoval",
+    "Stage10C.newtonianDensity",
+    "Stage10B.frostman"
+  ]
+}

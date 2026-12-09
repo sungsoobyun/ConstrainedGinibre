@@ -1,0 +1,7 @@
+# Future research repositories
+
+Keep this paper buildable from its own pinned Lake manifest. A future paper can begin in its own repository with a theorem inventory, source revision and reproducing consumer. An index repository can later record each paper's title, actual repository address, immutable release or commit, verified scope and DOI when one exists.
+
+Start a shared library when two papers need the same result on compatible carriers. First write a small consumer in the second project and compare the measures, normalisation, topologies and finiteness assumptions. Extract a closed set of modules with the per-file licences and upstream notices intact. Keep the half-plane geometry, special rate function and paper-specific adapters here. Give the library a tagged revision and rerun both paper consumers at that revision before either project switches dependency. Preserve the old paper release, names and statement manifest.
+
+Candidate first extractions include the symmetric Gaussian spectral integration formula, compact-probability energy semicontinuity and real energy translation. The first has substantial upstream provenance. The second needs a decision about the index filter. The third needs explicit conventions for extended energies. Prefer an existing Mathlib interface where its hypotheses and licence permit the intended reuse. [Infrastructure index](REUSABLE_INFRASTRUCTURE.md)

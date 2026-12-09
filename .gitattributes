@@ -1,0 +1,2 @@
+# Preserve the exact audited bytes on every checkout.
+* -text

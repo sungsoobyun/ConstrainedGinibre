@@ -1,0 +1,8 @@
+import ConstrainedGinibre
+
+#check ConstrainedGinibre.ginibre_lowerTail
+#check ConstrainedGinibre.constrainedEquilibrium_mixed
+#check ConstrainedGinibre.hardWallEquilibrium_iff_explicitWallFamily
+#check ConstrainedGinibre.gaussianMinimum_hardHalfPlane
+#check ConstrainedGinibre.ginibreMatrixLaw_lowerTail_all
+#check ConstrainedGinibre.ginibreEigenvalueLaw_lowerTail_all

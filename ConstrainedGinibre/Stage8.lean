@@ -1,0 +1,9 @@
+module
+
+public import ConstrainedGinibre.Stage8.Definitions
+public import ConstrainedGinibre.Stage8.Frozen.RegularisedEllipseGeometry
+public import ConstrainedGinibre.Stage8.Frozen.RegularisedEllipseZero
+public import ConstrainedGinibre.Stage8.Frozen.RegularisedEquilibriumDisc
+public import ConstrainedGinibre.Stage8.Frozen.RegularisedEllipseCauchyBound
+public import ConstrainedGinibre.Stage8.Frozen.RegularisedEllipseEulerLagrange
+public import ConstrainedGinibre.Stage8.Frozen.RegularisedEquilibriumEllipse
